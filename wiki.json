@@ -1,0 +1,269 @@
+{
+  "id": "2026-04-14-165741",
+  "generated_at": "2026-04-14T16:57:41.624564415Z",
+  "language": "en",
+  "pages": [
+    {
+      "slug": "1-overview",
+      "title": "Overview",
+      "file": "1-overview.md",
+      "section": "Get Started",
+      "level": "Beginner"
+    },
+    {
+      "slug": "2-quick-start",
+      "title": "Quick Start",
+      "file": "2-quick-start.md",
+      "section": "Get Started",
+      "level": "Beginner"
+    },
+    {
+      "slug": "3-hardware-and-software-prerequisites",
+      "title": "Hardware and Software Prerequisites",
+      "file": "3-hardware-and-software-prerequisites.md",
+      "section": "Get Started",
+      "group": "System Requirements and Environment Setup",
+      "level": "Beginner"
+    },
+    {
+      "slug": "4-compiler-configuration-and-build-system",
+      "title": "Compiler Configuration and Build System",
+      "file": "4-compiler-configuration-and-build-system.md",
+      "section": "Get Started",
+      "group": "System Requirements and Environment Setup",
+      "level": "Beginner"
+    },
+    {
+      "slug": "5-library-dependencies-i-o-api-netcdf-mpi",
+      "title": "Library Dependencies (I/O API, netCDF, MPI)",
+      "file": "5-library-dependencies-i-o-api-netcdf-mpi.md",
+      "section": "Get Started",
+      "group": "System Requirements and Environment Setup",
+      "level": "Beginner"
+    },
+    {
+      "slug": "6-benchmark-tutorial-walkthrough",
+      "title": "Benchmark Tutorial Walkthrough",
+      "file": "6-benchmark-tutorial-walkthrough.md",
+      "section": "Get Started",
+      "group": "Running Your First Simulation",
+      "level": "Beginner"
+    },
+    {
+      "slug": "7-model-input-data-and-test-cases",
+      "title": "Model Input Data and Test Cases",
+      "file": "7-model-input-data-and-test-cases.md",
+      "section": "Get Started",
+      "group": "Running Your First Simulation",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "8-execution-scripts-and-runtime-parameters",
+      "title": "Execution Scripts and Runtime Parameters",
+      "file": "8-execution-scripts-and-runtime-parameters.md",
+      "section": "Get Started",
+      "group": "Running Your First Simulation",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "9-cmaq-modeling-system-overview",
+      "title": "CMAQ Modeling System Overview",
+      "file": "9-cmaq-modeling-system-overview.md",
+      "section": "Deep Dive",
+      "group": "System Architecture and Program Flow",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "10-preprocessor-pipeline-mcip-icon-bcon",
+      "title": "Preprocessor Pipeline (MCIP, ICON, BCON)",
+      "file": "10-preprocessor-pipeline-mcip-icon-bcon.md",
+      "section": "Deep Dive",
+      "group": "System Architecture and Program Flow",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "11-postprocessing-and-model-evaluation-tools",
+      "title": "Postprocessing and Model Evaluation Tools",
+      "file": "11-postprocessing-and-model-evaluation-tools.md",
+      "section": "Deep Dive",
+      "group": "System Architecture and Program Flow",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "12-chemical-mechanism-compilation-workflow",
+      "title": "Chemical Mechanism Compilation Workflow",
+      "file": "12-chemical-mechanism-compilation-workflow.md",
+      "section": "Deep Dive",
+      "group": "System Architecture and Program Flow",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "13-gas-phase-chemistry-solvers",
+      "title": "Gas-Phase Chemistry Solvers",
+      "file": "13-gas-phase-chemistry-solvers.md",
+      "section": "Deep Dive",
+      "group": "Core Science Modules (CCTM)",
+      "level": "Advanced"
+    },
+    {
+      "slug": "14-aerosol-dynamics-and-thermodynamics",
+      "title": "Aerosol Dynamics and Thermodynamics",
+      "file": "14-aerosol-dynamics-and-thermodynamics.md",
+      "section": "Deep Dive",
+      "group": "Core Science Modules (CCTM)",
+      "level": "Advanced"
+    },
+    {
+      "slug": "15-cloud-processes-and-aqueous-chemistry",
+      "title": "Cloud Processes and Aqueous Chemistry",
+      "file": "15-cloud-processes-and-aqueous-chemistry.md",
+      "section": "Deep Dive",
+      "group": "Core Science Modules (CCTM)",
+      "level": "Advanced"
+    },
+    {
+      "slug": "16-atmospheric-transport-advection-and-diffusion",
+      "title": "Atmospheric Transport (Advection and Diffusion)",
+      "file": "16-atmospheric-transport-advection-and-diffusion.md",
+      "section": "Deep Dive",
+      "group": "Core Science Modules (CCTM)",
+      "level": "Advanced"
+    },
+    {
+      "slug": "17-dry-deposition-and-air-surface-exchange",
+      "title": "Dry Deposition and Air-Surface Exchange",
+      "file": "17-dry-deposition-and-air-surface-exchange.md",
+      "section": "Deep Dive",
+      "group": "Core Science Modules (CCTM)",
+      "level": "Advanced"
+    },
+    {
+      "slug": "18-photolysis-rate-calculations",
+      "title": "Photolysis Rate Calculations",
+      "file": "18-photolysis-rate-calculations.md",
+      "section": "Deep Dive",
+      "group": "Core Science Modules (CCTM)",
+      "level": "Advanced"
+    },
+    {
+      "slug": "19-cracmm-community-regional-atmospheric-chemistry-multiphase-mechanism",
+      "title": "CRACMM (Community Regional Atmospheric Chemistry Multiphase Mechanism)",
+      "file": "19-cracmm-community-regional-atmospheric-chemistry-multiphase-mechanism.md",
+      "section": "Deep Dive",
+      "group": "Chemical Mechanisms",
+      "level": "Advanced"
+    },
+    {
+      "slug": "20-cb6-racm-and-saprc-mechanisms",
+      "title": "CB6, RACM, and SAPRC Mechanisms",
+      "file": "20-cb6-racm-and-saprc-mechanisms.md",
+      "section": "Deep Dive",
+      "group": "Chemical Mechanisms",
+      "level": "Advanced"
+    },
+    {
+      "slug": "21-adding-and-customizing-chemical-mechanisms",
+      "title": "Adding and Customizing Chemical Mechanisms",
+      "file": "21-adding-and-customizing-chemical-mechanisms.md",
+      "section": "Deep Dive",
+      "group": "Chemical Mechanisms",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "22-integrated-source-apportionment-method-isam",
+      "title": "Integrated Source Apportionment Method (ISAM)",
+      "file": "22-integrated-source-apportionment-method-isam.md",
+      "section": "Deep Dive",
+      "group": "Instrumented Models and Diagnostics",
+      "level": "Advanced"
+    },
+    {
+      "slug": "23-decoupled-direct-method-ddm-3d",
+      "title": "Decoupled Direct Method (DDM-3D)",
+      "file": "23-decoupled-direct-method-ddm-3d.md",
+      "section": "Deep Dive",
+      "group": "Instrumented Models and Diagnostics",
+      "level": "Advanced"
+    },
+    {
+      "slug": "24-sulfur-tracking-model-stm",
+      "title": "Sulfur Tracking Model (STM)",
+      "file": "24-sulfur-tracking-model-stm.md",
+      "section": "Deep Dive",
+      "group": "Instrumented Models and Diagnostics",
+      "level": "Advanced"
+    },
+    {
+      "slug": "25-process-analysis-ipr-irr-budget-tool",
+      "title": "Process Analysis (IPR, IRR, Budget Tool)",
+      "file": "25-process-analysis-ipr-irr-budget-tool.md",
+      "section": "Deep Dive",
+      "group": "Instrumented Models and Diagnostics",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "26-wrf-cmaq-two-way-coupling",
+      "title": "WRF-CMAQ Two-Way Coupling",
+      "file": "26-wrf-cmaq-two-way-coupling.md",
+      "section": "Deep Dive",
+      "group": "Coupled Modeling Systems",
+      "level": "Advanced"
+    },
+    {
+      "slug": "27-mpas-cmaq-global-simulations",
+      "title": "MPAS-CMAQ Global Simulations",
+      "file": "27-mpas-cmaq-global-simulations.md",
+      "section": "Deep Dive",
+      "group": "Coupled Modeling Systems",
+      "level": "Advanced"
+    },
+    {
+      "slug": "28-inline-emissions-processing",
+      "title": "Inline Emissions Processing",
+      "file": "28-inline-emissions-processing.md",
+      "section": "Deep Dive",
+      "group": "Emissions Processing",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "29-biogenic-lightning-and-marine-emissions",
+      "title": "Biogenic, Lightning, and Marine Emissions",
+      "file": "29-biogenic-lightning-and-marine-emissions.md",
+      "section": "Deep Dive",
+      "group": "Emissions Processing",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "30-emission-control-and-scaling-desid",
+      "title": "Emission Control and Scaling (DESID)",
+      "file": "30-emission-control-and-scaling-desid.md",
+      "section": "Deep Dive",
+      "group": "Emissions Processing",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "31-version-control-and-contribution-workflow",
+      "title": "Version Control and Contribution Workflow",
+      "file": "31-version-control-and-contribution-workflow.md",
+      "section": "Deep Dive",
+      "group": "Developer Resources",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "32-code-management-and-style-guidelines",
+      "title": "Code Management and Style Guidelines",
+      "file": "32-code-management-and-style-guidelines.md",
+      "section": "Deep Dive",
+      "group": "Developer Resources",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "33-parallel-implementation-and-performance-optimization",
+      "title": "Parallel Implementation and Performance Optimization",
+      "file": "33-parallel-implementation-and-performance-optimization.md",
+      "section": "Deep Dive",
+      "group": "Developer Resources",
+      "level": "Advanced"
+    }
+  ]
+}
